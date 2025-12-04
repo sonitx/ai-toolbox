@@ -1,0 +1,5 @@
+{
+  "name": "Gemini AI Agent Chat",
+  "description": "A web application allowing users to interact with various Gemini AI agents, receiving responses as text or interactive charts, with options to copy text or download charts.",
+  "requestFramePermissions": []
+}
