@@ -10,6 +10,7 @@ export interface Agent {
 }
 
 export type ChartType = 'bar' | 'line' | 'pie' | 'table';
+export type ResponseType = 'text' | 'chart'; // New type for user-selected response format
 
 export interface ChartDataset {
   label: string;

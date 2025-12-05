@@ -1,38 +1,9 @@
 
 import { Agent } from './types';
 
-export const AGENTS: Agent[] = [
-  {
-    id: 'text-agent-flash',
-    name: 'Text Agent (Flash)',
-    model: 'gemini-2.5-flash',
-    description: 'A fast agent optimized for general text-based conversations.',
-    isChartAgent: false,
-  },
-  {
-    id: 'text-agent-pro',
-    name: 'Text Agent (Pro)',
-    model: 'gemini-3-pro-preview',
-    description: 'A powerful agent for complex text tasks, reasoning, and coding.',
-    isChartAgent: false,
-  },
-  {
-    id: 'chart-agent-flash',
-    name: 'Chart Agent (Flash)',
-    model: 'gemini-2.5-flash',
-    description: 'Generates structured data for charts (bar, line, pie, table).',
-    isChartAgent: true,
-  },
-  {
-    id: 'chart-agent-pro',
-    name: 'Chart Agent (Pro)',
-    model: 'gemini-3-pro-preview',
-    description: 'Generates advanced structured data for charts, suitable for complex visualizations.',
-    isChartAgent: true,
-  },
-];
+// Removed AGENTS constant, as it will be fetched from API.
 
-export const DEFAULT_AGENT_ID = 'text-agent-flash';
+export const DEFAULT_AGENT_ID = 'text-agent-flash'; // Will be used to try and select a default from API data.
 
 // Chart.js default colors for consistency
 export const CHART_COLORS = [
